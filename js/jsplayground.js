@@ -104,3 +104,38 @@ const key = "type";
 show("E3", record[key]);
 show("E4", "tags" in record)
 
+// ---------- F. Methods and this ----------
+const student = {
+  name: "Ayesha",
+  marks: [],
+  addMark(mark) {
+    this.marks.push(mark);
+    return this;
+  },
+  average() {
+    let sum = 0;
+    for (const m of this.marks) sum += m;
+    return sum / this.marks.length;
+  },
+};
+ 
+student.addMark(80).addMark(90);
+show("F1", student.average());
+ 
+const broken = {
+  label: "arrow",
+  read: () => this.label,
+};
+show("F2", broken.read());
+
+
+// ---------- G. Destructuring and spread ----------
+const { course, obtained: got, remark = "none" } = record;
+show("G1", `${course} ${got} ${remark}`);
+ 
+const copy = { ...record, obtained: 10 };
+show("G2", record.obtained + " vs " + copy.obtained);
+ 
+const same = record;
+same.obtained = 1;
+show("G3", record.obtained);
