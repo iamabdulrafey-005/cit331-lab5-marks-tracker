@@ -139,3 +139,4 @@ show("G2", record.obtained + " vs " + copy.obtained);
 const same = record;
 same.obtained = 1;
 show("G3", record.obtained);
+
