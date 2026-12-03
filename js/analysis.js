@@ -57,3 +57,4 @@ show("O3 original first id still", sampleData[0].id);
  
 show("O4 default sort of numbers", [10, 9, 100, 1].sort());
 show("O5 numeric sort", [10, 9, 100, 1].sort((a, b) => a - b));
+
