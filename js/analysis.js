@@ -11,7 +11,7 @@ const pct = (r) => Math.round((r.obtained / r.total) * 100);
  
 show("K0 records", sampleData.length);
 
-/ ---------- K. map: transform every record ----------
+
 const percentages = sampleData.map(pct);
 show("K1 percentages", percentages);
  
