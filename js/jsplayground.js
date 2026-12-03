@@ -7,3 +7,4 @@ function show(label, value) {
   out.textContent += label + ": " + text + "\n";
   console.log(label, value);
 }
+
