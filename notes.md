@@ -26,3 +26,5 @@ Using `[...records]` creates a copy of the original array, so sorting changes on
 "Use a course code like CIT331 (3 or 4 letters, then 3 digits)."
 "Total marks must be a whole number from 1 to 200."
 {obtained: "Marks obtained cannot be more than the total."}
+
+•## Validation about why anchors matter, then put ^ back and check that 123CIT331 is rejected again.

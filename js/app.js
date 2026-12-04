@@ -162,3 +162,4 @@ form.addEventListener("submit", (event) => {
   formMessage.textContent = "Record added.";
   render();
 });
+
