@@ -4,7 +4,7 @@ const emptyMessage = document.querySelector("#empty-message");
 const courseSelect = document.querySelector("#filter-course");
 const sortSelect = document.querySelector("#sort-by");
  
-let records = [...sampleData];          // a copy, so sampleData never changes
+let records = loadRecords() ?? [...sampleData];   // saved data, or a copy of the sample         // a copy, so sampleData never changes
 const view = { course: "all", sort: "newest" };
 // ---------- Filtering and sorting ----------
 const sorters = {
@@ -137,18 +137,20 @@ fields.forEach(field => {
  
 form.addEventListener("submit", (event) => {
   event.preventDefault();
+
   const data = Object.fromEntries(new FormData(form));
- 
+
   const errors = validateRecord(data);
   fields.forEach(field => showError(field, errors[field] ?? ""));
- 
+
   const firstBad = fields.find(field => errors[field]);
+
   if (firstBad) {
     formMessage.textContent = "";
     form.elements[firstBad].focus();
     return;
   }
- 
+
   records.push({
     id: nextId(),
     course: data.course.trim().toUpperCase(),
@@ -157,9 +159,14 @@ form.addEventListener("submit", (event) => {
     total: Number(data.total),
     date: data.date,
   });
- 
+
+  // Save records in localStorage
+  saveRecords(records);
+
+  // Reset the form
   form.reset();
+
   formMessage.textContent = "Record added.";
+
   render();
 });
-
