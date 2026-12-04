@@ -21,3 +21,8 @@ Uncaught ReferenceError: Cannot access 'isPass' before initialization
 4. Which error name did JSON.parse produce for single-quoted text?
 5. localStorage can only keep text. How do JSON.stringify and JSON.parse solve this?
 Using `[...records]` creates a copy of the original array, so sorting changes only the copy and keeps the original data unchanged.
+
+
+"Use a course code like CIT331 (3 or 4 letters, then 3 digits)."
+"Total marks must be a whole number from 1 to 200."
+{obtained: "Marks obtained cannot be more than the total."}
