@@ -2,7 +2,7 @@
 // The tests are at the bottom. Edit only the functions above the line.
  
 // Bug 1
-const double = (n) => { n * 2 };
+const double = (n) => n * 2;
  
 // Bug 2
 function sortNumbers(numbers) {
