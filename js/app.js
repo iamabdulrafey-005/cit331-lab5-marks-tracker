@@ -91,3 +91,4 @@ function render() {
   list.forEach(r => body.append(renderRow(r)));
   emptyMessage.hidden = list.length > 0;
   renderStats(list);
+}
