@@ -212,3 +212,5 @@ document.querySelector("#clear-all").addEventListener("click", () => {
   render();
   dataMessage.textContent = "All records deleted.";
 });
+
+
